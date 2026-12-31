@@ -1,15 +1,19 @@
 {
   "name": "sloth-highlander-theme-1",
-  "version": "0.0.3",
-  "displayName": "sloth-highlander-theme-1",
-  "description": "Tema para o VS Code inspirado no personagem Sloth do filme The Goonies.",
+  "version": "0.0.4",
+  "displayName": "Sloth Highlander Theme",
+  "description": "Suíte completa com 10 temas escuros e alto contraste para VS Code (3 Originais + 4 Modernos WCAG 2.1 AA/AAA + 3 Fusion Poliglotas) com Semantic Highlighting, destaque para equações/fórmulas e ampla cobertura de linguagens.",
   "publisher": "fernandoncidade1",
-  "id": "fernandoncidade1",
   "author": {
     "name": "Fernando Nillsson Cidade"
   },
   "license": "MIT",
   "homepage": "https://github.com/fernandoncidade/sloth-highlander-theme-1",
+  "qna": "marketplace",
+  "galleryBanner": {
+    "color": "#06070D",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.85.0"
   },
@@ -18,9 +22,18 @@
   ],
   "keywords": [
     "theme",
+    "dark",
+    "color-theme",
+    "high-contrast",
+    "semantic-highlighting",
+    "wcag",
+    "accessible",
+    "polyglot",
+    "latex",
+    "math",
+    "fusion",
     "sloth",
     "highlander",
-    "dark",
     "goonies"
   ],
   "icon": "icon.jpg",
@@ -31,26 +44,83 @@
   "bugs": {
     "url": "https://github.com/fernandoncidade/sloth-highlander-theme-1/issues"
   },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "build:check": "node src/build.mjs --check",
+    "test": "node --test tests/theme.test.mjs",
+    "audit:security": "npm audit --audit-level=low",
+    "package:check": "npx vsce ls",
+    "package": "npx vsce package",
+    "verify": "npm run build:check && npm test && npm run audit:security"
+  },
   "contributes": {
     "themes": [
       {
-        "label": "sloth-highlander-theme-1",
+        "id": "sloth-highlander-theme-1",
+        "label": "Sloth Highlander 1 — Original",
         "uiTheme": "vs-dark",
         "path": "./themes/sloth-highlander-theme-1-color-theme.json"
       },
       {
-        "label": "sloth-highlander-theme-2",
+        "id": "sloth-highlander-theme-2",
+        "label": "Sloth Highlander 2 — Original",
         "uiTheme": "vs-dark",
         "path": "./themes/sloth-highlander-theme-2-color-theme.json"
       },
       {
-        "label": "sloth-highlander-theme-3",
+        "id": "sloth-highlander-theme-3",
+        "label": "Sloth Highlander 3 — Original",
         "uiTheme": "vs-dark",
         "path": "./themes/sloth-highlander-theme-3-color-theme.json"
+      },
+      {
+        "id": "sloth-highlander-abyssal-galleon",
+        "label": "Sloth Highlander — Abyssal Galleon",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sloth-highlander-abyssal-galleon-color-theme.json"
+      },
+      {
+        "id": "sloth-highlander-midnight-cove",
+        "label": "Sloth Highlander — Midnight Cove",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sloth-highlander-midnight-cove-color-theme.json"
+      },
+      {
+        "id": "sloth-highlander-pirates-ember",
+        "label": "Sloth Highlander — Pirate's Ember",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sloth-highlander-pirates-ember-color-theme.json"
+      },
+      {
+        "id": "sloth-highlander-theme-hc",
+        "label": "Sloth Highlander — Abyssal High Contrast",
+        "uiTheme": "hc-black",
+        "path": "./themes/sloth-highlander-theme-hc-color-theme.json"
+      },
+      {
+        "id": "sloth-highlander-fusion-1",
+        "label": "Sloth Highlander Fusion 1 — Obsidian Spectrum",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sloth-highlander-fusion-1-color-theme.json"
+      },
+      {
+        "id": "sloth-highlander-fusion-2",
+        "label": "Sloth Highlander Fusion 2 — Twilight Spectrum",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sloth-highlander-fusion-2-color-theme.json"
+      },
+      {
+        "id": "sloth-highlander-fusion-3",
+        "label": "Sloth Highlander Fusion 3 — Inferno Spectrum",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sloth-highlander-fusion-3-color-theme.json"
       }
     ]
   },
   "devDependencies": {
-    "@vscode/vsce": "^3.9.2"
+    "@vscode/vsce": "^4.1.1"
+  },
+  "overrides": {
+    "minimatch": "^11.0.8"
   }
 }

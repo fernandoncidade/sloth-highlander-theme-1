@@ -1,2 +1,55 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Auto-detect text files and enforce LF line endings across Windows, macOS, and Linux
+# (aligned with .editorconfig and Linux CI checks)
+* text=auto eol=lf
+
+# Source, theme JSON, configuration, and documentation
+*.mjs text eol=lf
+*.js text eol=lf
+*.cjs text eol=lf
+*.ts text eol=lf
+*.json text eol=lf
+*.jsonc text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf
+*.sh text eol=lf
+.editorconfig text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+.vscodeignore text eol=lf
+.npmrc text eol=lf
+.nvmrc text eol=lf
+LICENSE text eol=lf
+
+# Windows-only scripts (if added later)
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Generated / lock files (collapse noisy diffs on GitHub)
+package-lock.json text eol=lf linguist-generated=true
+
+# Binary assets (disable text normalization and textual diffs)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.vsix binary
+*.zip binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+
+# Exclude development metadata from `git archive` exports
+.github export-ignore
+.editorconfig export-ignore
+.gitattributes export-ignore
+.gitignore export-ignore
+.vscode export-ignore
+.vscodeignore export-ignore
+.npmrc export-ignore
+.nvmrc export-ignore
+tests export-ignore
